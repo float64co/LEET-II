@@ -5169,8 +5169,6 @@ def draw_intro(stdscr, t, bands):
             run, run_attr = run + ch, attr
         _intro_put(stdscr, y, run_x, run, run_attr)
 
-    label = f" zoom {zoom:.0e} " if t < INTRO_PASS else ""
-    _intro_put(stdscr, rows - 1, 1, label, name)
     skip = " any key to skip "
     _intro_put(stdscr, rows - 1, max(0, cols - len(skip) - 1), skip, name)
     stdscr.refresh()
